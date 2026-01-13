@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    function changeText() {
+      document.getElementById("demo").innerHTML = "Mouse is over the text!";
+    }
+  </script>
+</head>
+<body>
+  <p id="demo" onmouseover="changeText()">Hover over this text.</p>
+</body>
+</html>

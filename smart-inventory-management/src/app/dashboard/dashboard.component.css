@@ -1,0 +1,71 @@
+.container {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.header {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.8;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.bg-image:hover {
+    opacity: 1;
+}
+
+.header h1 {
+    color: #ffffff;
+    font-size: 2.5em;
+    padding: 20px;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Optional: Adds a subtle shadow effect */
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.menu-item {
+    background-color: #ff0707;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.menu-item:hover {
+    background-color: #000000;
+    transform: translateY(-3px);
+}
+
+.menu-item i {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.menu-item span {
+    font-size: 1.2em;
+}

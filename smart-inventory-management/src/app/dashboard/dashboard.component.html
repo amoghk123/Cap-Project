@@ -1,0 +1,43 @@
+<div class="container mt-4">
+    <div class="header">
+        <img src="assets/BG.jpg" alt="Background Image" class="bg-image">
+        <h1>Welcome to Smart Inventory Management System</h1>
+    </div>
+
+    <div class="menu">
+        <!-- Dashboard menu items -->
+        
+        <div class="menu-item" routerLink="/user-management" routerLinkActive="active">
+            <i class="fas fa-users"></i>
+            <span>User Management</span>
+        </div>
+        <div class="menu-item" routerLink="/categories" routerLinkActive="active">
+            <i class="fas fa-boxes"></i>
+            <span>Categories</span>
+        </div>
+        <div class="menu-item" routerLink="/products" routerLinkActive="active">
+            <i class="fas fa-cube"></i>
+            <span>Products</span>
+        </div>
+        <div class="menu-item" routerLink="/inventory" routerLinkActive="active">
+            <i class="fas fa-dolly"></i>
+            <span>Inventory</span>
+        </div>
+        <div class="menu-item" routerLink="/orders" routerLinkActive="active">
+            <i class="fas fa-file-alt"></i>
+            <span>Orders</span>
+        </div>
+        <div class="menu-item" routerLink="/sales" routerLinkActive="active">
+            <i class="fas fa-chart-line"></i>
+            <span>Sales</span>
+        </div>
+        <!-- Add Item button -->
+        <div class="menu-item" routerLink="/add-item" routerLinkActive="active">
+            <i class="fas fa-plus-circle"></i>
+            <span>Add Item</span>
+        </div>
+    </div>
+
+    
+</div>
+<router-outlet></router-outlet>

@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SoftwareIdentity tagId="wix:bundle/EDC38F90-E61A-4CE9-B8C2-759325351312" name="Microsoft .NET SDK 8.0.302 (x64)" version="8.3.224.28002" versionScheme="multipartnumeric" xmlns="http://standards.iso.org/iso/19770/-2/2015/schema.xsd">
+  <Entity name="Microsoft Corporation" regid="microsoft.com" role="softwareCreator tagCreator" />
+  <Meta persistentId="wix:bundle.upgrade/D56E82C8-5E6D-7D66-7C56-CEDE6610CFBA" />
+</SoftwareIdentity>

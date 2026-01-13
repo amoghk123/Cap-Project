@@ -1,0 +1,83 @@
+/* Container styling with background image */
+.contact-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    background-image: url('contactus.avif'); /* Background image path */
+    background-size: cover;
+    background-position: center;
+    color: #fff; /* Text color */
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  /* Contact header styles */
+  .contact-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .contact-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+  
+  .contact-header p {
+    font-size: 1.2em;
+  }
+  
+  /* Form group styles */
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    font-size: 1.1em;
+    font-weight: bold;
+  }
+  
+  /* Form control styles */
+  .form-control {
+    background: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+    border: none;
+    padding: 10px;
+    font-size: 1em;
+    border-radius: 5px;
+  }
+  
+  .form-control:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(81, 203, 238, 1); /* Light blue shadow on focus */
+  }
+  
+  /* Error message styles */
+  .error-message {
+    color: #dc3545;
+    font-size: 0.9em;
+    margin-top: 5px;
+  }
+  
+  /* Submit button styles */
+  .btn-primary {
+    background-color: #007bff; /* Blue button background */
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+  }
+  
+  .btn-primary:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-3px);
+  }
+  
+  /* Keyframes animation for fadeIn effect */
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  

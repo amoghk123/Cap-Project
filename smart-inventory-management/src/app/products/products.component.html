@@ -1,0 +1,65 @@
+<div class="container">
+  <h2>Product Management</h2>
+  
+  <form [formGroup]="productForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="productID">Product ID:</label>
+      <input type="text" id="productID" formControlName="ProductID" class="form-control" required>
+      <div *ngIf="productForm.get('ProductID')?.invalid && productForm.get('ProductID')?.touched" class="invalid-feedback">
+        Product ID is required.
+      </div>
+    </div>
+    
+    <div class="form-group">
+      <label for="productName">Product Name:</label>
+      <input type="text" id="productName" formControlName="ProductName" class="form-control" required>
+      <div *ngIf="productForm.get('ProductName')?.invalid && productForm.get('ProductName')?.touched" class="invalid-feedback">
+        Product Name is required.
+      </div>
+    </div>
+    
+    <div class="form-group">
+      <label for="productCategory">Category:</label>
+      <input type="text" id="productCategory" formControlName="Catagory" class="form-control" required>
+      <div *ngIf="productForm.get('Catagory')?.invalid && productForm.get('Catagory')?.touched" class="invalid-feedback">
+        Category is required.
+      </div>
+    </div>
+    
+    <div class="form-group">
+      <label for="productDescription">Description:</label>
+      <textarea id="productDescription" formControlName="Description" class="form-control"></textarea>
+    </div>
+    
+    <div class="form-group">
+      <label for="productQuantity">Quantity:</label>
+      <input type="number" id="productQuantity" formControlName="Quantity" class="form-control" required>
+      <div *ngIf="productForm.get('Quantity')?.invalid && productForm.get('Quantity')?.touched" class="invalid-feedback">
+        Quantity must be at least 1.
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="productPrice">Price:</label>
+      <input type="number" id="productPrice" formControlName="Price" class="form-control" required>
+      <div *ngIf="productForm.get('Price')?.invalid && productForm.get('Price')?.touched" class="invalid-feedback">
+        Price is required.
+      </div>
+    </div>
+    
+    <button type="submit" class="btn btn-primary">Submit</button>
+    <button type="button" class="btn btn-secondary ml-2" (click)="onReset()">Reset</button>
+    <button type="button" class="btn btn-danger ml-2" (click)="onDelete()">Delete</button>
+  </form>
+  
+  <div class="product-list">
+    <h3>Product List</h3>
+    <ul>
+      <li *ngFor="let product of products">
+        {{ product.ProductID }} - {{ product.ProductName }} - {{ product.Catagory }} - {{ product.Description }} - {{ product.Quantity }} - {{ product.Price }}
+        <button (click)="editProduct(product)">Edit</button>
+        <button (click)="deleteProduct(product.ProductID)">Delete</button>
+      </li>
+    </ul>
+  </div>
+</div>

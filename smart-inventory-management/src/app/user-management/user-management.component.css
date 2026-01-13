@@ -1,0 +1,43 @@
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .user-info {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+  
+  .user-info h2 {
+    color: #333;
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  
+  .user-info p {
+    color: #555;
+    font-size: 1.2em;
+  }
+  
+  .timestamp {
+    color: #888;
+    font-size: 0.9em;
+    margin-top: 10px;
+  }
+  
+  .button-row {
+    margin-top: 20px;
+  }
+  
+  .button-row button {
+    margin-right: 10px;
+  }
+  
+  .error-message {
+    color: #f00;
+    margin-top: 10px;
+  }
+  

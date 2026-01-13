@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    function keyDownHandler(event) {
+      document.getElementById("output").innerHTML = "Key pressed: " + event.key;
+    }
+  </script>
+</head>
+<body onkeydown="keyDownHandler(event)">
+  <p>Press any key...</p>
+  <p id="output"></p>
+</body>
+</html>

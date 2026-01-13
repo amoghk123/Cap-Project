@@ -1,0 +1,53 @@
+<div class="container">
+    <h2>Add New Item</h2>
+    <form [formGroup]="itemForm" (ngSubmit)="onSubmit()">
+      <!-- <div class="form-group"> -->
+        <!-- <label for="productID">Product ID:</label>
+        <input type="number" id="productID" formControlName="productID" class="form-control" required>
+        <div *ngIf="itemForm.get('productID')?.invalid && itemForm.get('productID')?.touched" class="invalid-feedback">
+          Product ID is required.
+        </div>
+      </div> -->
+  
+      <div class="form-group">
+        <label for="productName">Product Name:</label>
+        <input type="text" id="productName" formControlName="productName" class="form-control" required>
+        <div *ngIf="itemForm.get('productName')?.invalid && itemForm.get('productName')?.touched" class="invalid-feedback">
+          Product Name is required.
+        </div>
+      </div>
+  
+      <div class="form-group">
+        <label for="category">Category:</label>
+        <input type="text" id="category" formControlName="category" class="form-control" required>
+        <div *ngIf="itemForm.get('category')?.invalid && itemForm.get('category')?.touched" class="invalid-feedback">
+          Category is required.
+        </div>
+      </div>
+  
+      <div class="form-group">
+        <label for="description">Description:</label>
+        <textarea id="description" formControlName="description" class="form-control"></textarea>
+      </div>
+  
+      <div class="form-group">
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" formControlName="quantity" class="form-control" required>
+        <div *ngIf="itemForm.get('quantity')?.invalid && itemForm.get('quantity')?.touched" class="invalid-feedback">
+          Quantity must be at least 1.
+        </div>
+      </div>
+  
+      <div class="form-group">
+        <label for="price">Price:</label>
+        <input type="number" id="price" formControlName="price" class="form-control" required>
+        <div *ngIf="itemForm.get('price')?.invalid && itemForm.get('price')?.touched" class="invalid-feedback">
+          Price must be a valid number.
+        </div>
+      </div>
+  
+      <button type="submit" class="btn btn-primary">Submit</button>
+      <button type="button" class="btn btn-secondary ml-2" (click)="onReset()">Reset</button>
+      <button type="button" class="btn btn-danger ml-2" (click)="onDelete()">Delete</button>
+    </form>
+  </div>
